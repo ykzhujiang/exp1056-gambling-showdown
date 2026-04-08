@@ -1,0 +1,25 @@
+{
+  "verdict": "FAIL",
+  "style": "realistic",
+  "assets": [
+    {
+      "label": "赵勇",
+      "type": "character",
+      "verdict": "ERROR",
+      "error": "Check returned no result"
+    },
+    {
+      "label": "黑哥",
+      "type": "character",
+      "verdict": "ERROR",
+      "error": "Check returned no result"
+    },
+    {
+      "label": "地下赌场",
+      "type": "scene",
+      "verdict": "ERROR",
+      "error": "Check returned no result"
+    }
+  ],
+  "summary": "0/3 assets passed"
+}

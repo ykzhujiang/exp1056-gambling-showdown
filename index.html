@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EXP-1056《最后一手》— V6.1 分镜剧本</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0a;color:#e0d8cc;font-family:'PingFang SC','Noto Sans SC',sans-serif;font-size:18px;line-height:1.8;max-width:480px;margin:0 auto;padding:20px 16px}
+h1{font-size:28px;color:#d4a853;text-align:center;margin:30px 0 10px;letter-spacing:2px;text-shadow:0 0 20px rgba(212,168,83,.3)}
+.subtitle{text-align:center;color:#8a7a5a;font-size:14px;margin-bottom:30px}
+.meta{background:#1a1710;border:1px solid #2a2418;border-radius:12px;padding:16px;margin:20px 0}
+.meta-row{display:flex;justify-content:space-between;margin:4px 0;font-size:14px}
+.meta-label{color:#8a7a5a}
+.meta-value{color:#d4a853}
+h2{font-size:22px;color:#d4a853;margin:30px 0 16px;border-bottom:1px solid #2a2418;padding-bottom:8px}
+h3{font-size:18px;color:#c4985a;margin:20px 0 12px}
+.character{background:#1a1710;border-left:3px solid #d4a853;padding:14px 16px;margin:12px 0;border-radius:0 8px 8px 0}
+.character-name{color:#d4a853;font-weight:bold;font-size:16px}
+.character-desc{color:#b0a890;font-size:15px;margin-top:6px}
+.scene{background:#0f1a0f;border-left:3px solid #4a8a4a;padding:14px 16px;margin:12px 0;border-radius:0 8px 8px 0}
+.scene-name{color:#6ab06a;font-weight:bold;font-size:16px}
+.scene-desc{color:#90b090;font-size:15px;margin-top:6px}
+.asset-img{width:100%;border-radius:8px;margin:10px 0;box-shadow:0 4px 20px rgba(0,0,0,.5)}
+.segment{background:linear-gradient(135deg,#1a1408,#0f0a04);border:1px solid #2a2010;border-radius:16px;padding:20px 16px;margin:24px 0}
+.segment-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.segment-title{font-size:20px;color:#d4a853;font-weight:bold}
+.segment-dur{background:#2a2010;color:#d4a853;padding:4px 12px;border-radius:20px;font-size:13px}
+.seg-meta{font-size:14px;color:#8a7a5a;margin:4px 0}
+.seg-meta strong{color:#b0986a}
+.physical-state{background:#0a0f0a;border:1px solid #1a2a1a;border-radius:8px;padding:12px;margin:12px 0}
+.physical-state-title{color:#6ab06a;font-size:14px;font-weight:bold;margin-bottom:8px}
+.ps-item{font-size:14px;color:#90b090;margin:4px 0}
+.part{margin:16px 0;padding:12px 16px;border-radius:10px;position:relative}
+.part-num{position:absolute;top:-8px;left:12px;background:#d4a853;color:#0a0a0a;font-size:11px;font-weight:bold;padding:2px 8px;border-radius:10px}
+.part-1{background:linear-gradient(90deg,#2a1810,#1a1008);border-left:3px solid #e05030}
+.part-2{background:linear-gradient(90deg,#10182a,#080f1a);border-left:3px solid #3060c0}
+.part-3{background:linear-gradient(90deg,#2a2010,#1a1508);border-left:3px solid #d4a853}
+.part-4{background:linear-gradient(90deg,#1a0a08,#2a1510);border-left:3px solid #ff4020}
+.part-text{font-size:16px;line-height:1.9;margin-top:4px}
+.dialogue{color:#ffd700;font-style:italic}
+.inner{color:#7090d0;font-style:italic}
+.camera{background:#0a0a14;border:1px solid #1a1a30;border-radius:8px;padding:12px;margin-top:16px;font-size:14px;color:#7070b0}
+.camera::before{content:'🎬 ';font-size:16px}
+footer{text-align:center;color:#4a4030;font-size:12px;margin-top:40px;padding:20px 0;border-top:1px solid #1a1810}
+</style>
+</head>
+<body>
+
+<h1>🎴 最后一手</h1>
+<p class="subtitle">EXP-1056 | V6.1 Seedance 2.0 短剧剧本</p>
+
+<div class="meta">
+<div class="meta-row"><span class="meta-label">风格</span><span class="meta-value">写实拟真</span></div>
+<div class="meta-row"><span class="meta-label">画风</span><span class="meta-value">影视级暗黑赌场</span></div>
+<div class="meta-row"><span class="meta-label">时空</span><span class="meta-value">中国·当代·地下赌场</span></div>
+<div class="meta-row"><span class="meta-label">时长</span><span class="meta-value">15秒 × 1 Segment</span></div>
+</div>
+
+<h2>🎭 角色设定</h2>
+
+<div class="character">
+<div class="character-name">赵勇（主角）</div>
+<img src="production/assets/赵勇.png" alt="赵勇" class="asset-img">
+<div class="character-desc">三十出头，32岁，175cm偏瘦但有韧劲，肤色偏黄略暗沉。短寸头，眼窝深陷带着疲惫但目光锐利如刀，颧骨突出，下颌线分明。穿一件褪色的黑色旧皮衣内搭灰色圆领T恤。左手无名指缺了一截——那是之前赌输的代价。</div>
+</div>
+
+<div class="character">
+<div class="character-name">黑哥（对手）</div>
+<img src="production/assets/黑哥.png" alt="黑哥" class="asset-img">
+<div class="character-desc">四十多岁，45岁，180cm壮硕魁梧，肤色偏黑粗糙。光头锃亮，脖子上戴着拇指粗的金链子，穿黑色丝绸衬衫敞着两颗扣子，满脸横肉，笑起来露出一颗金牙，双手粗大布满老茧。</div>
+</div>
+
+<h2>🏙️ 场景</h2>
+
+<div class="scene">
+<div class="scene-name">地下赌场</div>
+<img src="production/assets/地下赌场.png" alt="地下赌场" class="asset-img">
+<div class="scene-desc">昏暗潮湿的地下室改造的赌场，中央一张墨绿色绒面牌桌，桌上堆满五颜六色的筹码和散落的扑克牌。头顶一盏昏黄的工业吊灯照出锥形光柱，烟雾缭绕弥漫在灯光中。背景隐约可见几个围观者的黑色剪影，墙壁是粗糙的水泥面。</div>
+</div>
+
+<h2>📽️ 分镜剧本</h2>
+
+<div class="segment">
+<div class="segment-header">
+<span class="segment-title">Segment 01</span>
+<span class="segment-dur">15s</span>
+</div>
+<div class="seg-meta"><strong>场景：</strong>地下赌场</div>
+<div class="seg-meta"><strong>演员：</strong>赵勇, 黑哥</div>
+
+<div class="physical-state">
+<div class="physical-state-title">⚡ Physical State</div>
+<div class="ps-item"><strong>黑哥</strong>：画面左侧，身体前倾靠向牌桌，双手按在桌面上，下巴微抬，嘴角咧开露出金牙，视线斜向下方看着自己摊开的牌</div>
+<div class="ps-item"><strong>赵勇</strong>：画面右侧，靠在椅背上，左手搭在桌沿，右手覆盖着未翻的底牌，面无表情，视线低垂看着桌面中央的筹码堆</div>
+</div>
+
+<div class="part part-1">
+<span class="part-num">Part 1</span>
+<div class="part-text">【黑哥】猛地将四张A拍在绿色绒面上，金链子随动作晃荡，他咧嘴大笑说：<span class="dialogue">"小子，认命吧。"</span></div>
+</div>
+
+<div class="part part-2">
+<span class="part-num">Part 2</span>
+<div class="part-text">【赵勇】纹丝不动地盯着那四张A，左手无名指的断截面在灯光下格外刺眼，内心独白：<span class="inner">"概率从来不会骗人。"</span></div>
+</div>
+
+<div class="part part-3">
+<span class="part-num">Part 3</span>
+<div class="part-text">【赵勇】忽然坐直身体，不紧不慢地伸手整了整皮衣领子，嘴角浮起一丝笑意说：<span class="dialogue">"大哥，你算漏了一张。"</span></div>
+</div>
+
+<div class="part part-4">
+<span class="part-num">Part 4</span>
+<div class="part-text">【赵勇】右手手指缓缓翻开五张底牌——10JQKA同花顺在灯光下依次亮出，【黑哥】猛地站起撞翻椅子，【赵勇】伸出那只断指的左手拢过筹码说：<span class="dialogue">"数学课别逃太多。"</span></div>
+</div>
+
+<div class="camera">运镜：中近景双人对峙→手部特写拍牌→赵勇面部特写微表情→手部特写缓慢翻牌→全景牌桌众人反应，180度轴线始终在牌桌纵轴右侧</div>
+</div>
+
+<footer>
+Trinity V3 | Operator Agent | CYCLE-operator-777<br>
+EXP-1056 Phase 1 — 等待朱江确认后进入 Phase 2（Seedance 视频生成）
+</footer>
+
+</body>
+</html>
